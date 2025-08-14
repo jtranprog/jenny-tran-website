@@ -1,0 +1,21 @@
+body {
+    padding: 100px;
+    font-family: 'Courier New', monospace;
+    line-height: 1.6;
+}
+
+div.top-line, div.sub-header {
+    font-size: 50px;
+}
+
+div.title {
+    font-size: 100px;
+}
+
+.fa-brands {
+    background-color:white;
+    color: black;
+    font-size: 80px;
+    text-decoration: none;
+}
+
